@@ -55,29 +55,11 @@ Website Project 1 – https://karibusana.or.tz/pages/home.html
 
 Website Project 2 – https://www.hilmersheights.de/
 
-Database Mnagement system – (link)
+Website Project 3 - Wangusu.com
 
-## 🚀 Featured Project
-
-### Karibu Sana Environmental Website
-
-Live Website  
-https://karibusana.or.tz/pages/home.html
-
-A professional website developed to support environmental conservation initiatives and community awareness.
-
-Features
-- Responsive website layout
-- Informational pages about conservation
-- Structured navigation
-- Clean design
-
-Technologies Used
-- HTML
-- CSS
-- JavaScript
 
 ## 📫 Contact
 
-GitHub: https://github.com/Wangusu   
+GitHub: https://github.com/Wangusu 
+Instagram: Wangusjr.dll
 Email: lastdougie@gmail.com
