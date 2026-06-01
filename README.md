@@ -55,11 +55,11 @@ Website Project 1 – https://karibusana.or.tz/pages/home.html
 
 Website Project 2 – https://www.hilmersheights.de/
 
-Website Project 3 - Wangusu.com
+Website Project 3 - https://wangusu.com/
 
 
 ## 📫 Contact
 
 GitHub: https://github.com/Wangusu 
-Instagram: Wangusjr.dll
+Instagram: https://www.instagram.com/wangsjr.dll/
 Email: lastdougie@gmail.com
