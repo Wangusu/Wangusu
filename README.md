@@ -6,15 +6,19 @@
 
 ## ⚙️ About Me
 
+## ⚙️ About Me
+
 👋 Hi there! I'm a passionate full-stack developer with a deep love for all things tech.
 I care about user experience as much as functionality, because a website should not only work well but feel good to use.
 
 **What I do:**
 
-- 💻 **Full-Stack Developer** 
-- 🎨 **UI/UX Designer** 
-- 📡 **IoT Explorer** 
-- 🤖 **AI Tools & Workflow Automation** 
+- 💻 **Full-Stack Developer**
+- 🎨 **UI/UX Designer**
+- 📡 **IoT Explorer**
+- 🤖 **AI Tools & Workflow Automation**
+
+🌐 **See my work:** [wangusu.com](https://wangusu.com/) 
 
 ## 💻 Tech Stack & Tools
 
