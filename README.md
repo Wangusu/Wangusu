@@ -41,9 +41,9 @@
 
 ## 🌍 Projects
 
-- 🏡 [Modern Estates](https://modernestates.co.tz/)
-- ⛵ [Paradise Dhow Zanzibar](https://paradisedhowzanzibar.com/)
-- 🌴 [Karibu Sana](https://karibusana.or.tz/pages/home.html)
+- 🏡 **[Modern Estates](https://modernestates.co.tz/)** – Website for a Zanzibar property consultancy offering 3D design, construction, finishing and property management.
+- ⛵ **[Paradise Dhow Zanzibar](https://paradisedhowzanzibar.com/)** – Website for a travel business offering luxury dhow cruises, safaris and island experiences in Zanzibar and Tanzania.
+- 🌴 **[Karibu Sana](https://karibusana.or.tz/pages/home.html)** – Website for Saving Africa's Nature, a Dar es Salaam non-profit working on wildlife conservation, education and community empowerment, with membership, volunteering and donation pages.
 
 ## 🏆 Certifications
 
