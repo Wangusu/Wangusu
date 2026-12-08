@@ -4,25 +4,13 @@
 
 <p align="center"><b>Web Developer • Networking & Cybersecurity • Intelligent Automation</b></p>
 
-<p align="center"><em>I build fast, responsive websites, and I care about the network and security underneath them.</em></p>
-
-## 🌐 Connect with Me
-
-<p align="center">
-  <a href="https://github.com/Wangusu"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.instagram.com/wangsjr.dll/"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="mailto:lastdougie@gmail.com"><img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-</p>
-
-<p align="center">📫 lastdougie@gmail.com</p>
-
 ## ⚙️ About Me
 
 👋 Hi there! I'm a passionate web developer with a deep love for all things tech. Whether I'm crafting database-driven systems 🛠️, designing elegant, responsive frontends 🎨, or troubleshooting the network and security underneath it all 🔐, I bring creativity and precision to every project.
 
 I care about user experience just as much as functionality. I believe a website should not only work well but feel good to use. Lately I'm also exploring AI tools and workflow automation 🤖 to build smarter and faster. I'm driven by the thrill of solving real-world problems and turning ideas into reality, one line of code at a time! 💻
 
-## 💻 Tech Stack
+## 💻 Tech Stack & Tools
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,mysql,java,py&perline=8" alt="Tech stack" />
@@ -35,12 +23,6 @@ I care about user experience just as much as functionality. I believe a website 
   <img src="https://img.shields.io/badge/AUTOMATION-16a34a?style=for-the-badge" alt="Automation" />
   <img src="https://img.shields.io/badge/AI_TOOLS-7c3aed?style=for-the-badge" alt="AI tools" />
 </p>
-
-## 🌍 Projects
-
-- 🏡 **[Modern Estates](https://modernestates.co.tz/)** – Website for a Zanzibar property consultancy offering 3D design, construction, finishing and property management.
-- ⛵ **[Paradise Dhow Zanzibar](https://paradisedhowzanzibar.com/)** – Website for a travel business offering luxury dhow cruises, safaris and island experiences in Zanzibar and Tanzania.
-- 🌴 **[Karibu Sana](https://karibusana.or.tz/pages/home.html)** – Website for Saving Africa's Nature, a Dar es Salaam non-profit working on wildlife conservation, education and community empowerment, with membership, volunteering and donation pages.
 
 ## 🏆 Certifications
 
@@ -62,14 +44,12 @@ I care about user experience just as much as functionality. I believe a website 
   <img src="https://streak-stats.demolab.com/?user=Wangusu&theme=tokyonight&border_radius=12" alt="GitHub streak and contributions" />
 </p>
 
-## 📈 Contribution Graph
+## 📫 Contact Me
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Wangusu&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
+  <a href="https://github.com/Wangusu"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.instagram.com/wangsjr.dll/"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="mailto:lastdougie@gmail.com"><img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </p>
 
-## ✍️ Random Dev Quote
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random dev quote" />
-</p>
+<p align="center">📫 lastdougie@gmail.com</p>
