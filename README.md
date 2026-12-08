@@ -1,21 +1,37 @@
 <img width="1000" height="200" alt="header_1" src="https://github.com/user-attachments/assets/a01002e5-011a-46d3-a1a2-51f574d587cf" />
 
-# Hi, I'm Daudi Wangusu 👋
+<h2 align="center">👨‍💻 About Me</h2>
 
-💻 Full Stack Web Developer  
-📍 Dar es Salaam, Tanzania 
+<p align="center">
+  <em>I build fast, responsive websites, and I care about the network and security underneath them.</em>
+</p>
 
-I build web applications, database systems, and responsive websites that solve real-world problems.
-Currently focused on improving my backend development and database engineering skills.
+<p align="center">
+  <img src="https://img.shields.io/badge/Web_Development-1664d9?style=for-the-badge&logo=html5&logoColor=white" alt="Web Development" />
+  <img src="https://img.shields.io/badge/Networking-0b1f3a?style=for-the-badge&logo=cisco&logoColor=white" alt="Networking" />
+  <img src="https://img.shields.io/badge/Cybersecurity-b3202a?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Cybersecurity" />
+  <img src="https://img.shields.io/badge/Intelligent_Automation-16a34a?style=for-the-badge&logo=githubactions&logoColor=white" alt="Intelligent Automation" />
+</p>
 
+| | What I do |
+|---|---|
+| 🌐 **Web** | Responsive websites and database-driven systems, from design to launch |
+| 🛰️ **Networking** | Network concepts, infrastructure and troubleshooting |
+| 🔐 **Security** | Building with security in mind, and learning more every day |
+| 🤖 **AI & automation** | Exploring AI tools, workflow automation and AI-assisted development |
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+</p>
 ## 👨‍💻 About Me
 
-- 🎓 Information Technology student at the University of Dar es Salaam
+- 🔧 Interested in Web Development, Networking Infrastructure, Cybersecurity, and Intelligent Automation
 - 💻 Experienced in developing responsive websites and database-driven systems
 - 🌐 Knowledgeable in computer networking concepts and network troubleshooting
 - 🤖 Exploring Artificial Intelligence tools, workflow automation, and AI-assisted development
-- 🌱 Currently improving my backend development, API integration, and database engineering skills
-- 🔧 Interested in Web Development, Networking Infrastructure, Cybersecurity, and Intelligent Automation
+
  ## 🛠 Tech Stack
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
