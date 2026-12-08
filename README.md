@@ -6,9 +6,17 @@
 
 ## ⚙️ About Me
 
-👋 Hi there! I'm a passionate web developer with a deep love for all things tech. Whether I'm crafting database-driven systems 🛠️, designing elegant, responsive frontends 🎨, or troubleshooting the network and security underneath it all 🔐, I bring creativity and precision to every project.
+## ⚙️ About Me
 
-I care about user experience just as much as functionality. I believe a website should not only work well but feel good to use. Lately I'm also exploring AI tools and workflow automation 🤖 to build smarter and faster. I'm driven by the thrill of solving real-world problems and turning ideas into reality, one line of code at a time! 💻
+👋 Hi there! I'm a passionate full-stack developer with a deep love for all things tech.
+I care about user experience as much as functionality, because a website should not only work well but feel good to use.
+
+**What I do:**
+
+- 💻 **Full-Stack Developer** 
+- 🎨 **UI/UX Designer** 
+- 📡 **IoT Explorer** 
+- 🤖 **AI Tools & Workflow Automation** 
 
 ## 💻 Tech Stack & Tools
 
