@@ -6,8 +6,6 @@
 
 ## ⚙️ About Me
 
-## ⚙️ About Me
-
 👋 Hi there! I'm a passionate full-stack developer with a deep love for all things tech.
 I care about user experience as much as functionality, because a website should not only work well but feel good to use.
 
